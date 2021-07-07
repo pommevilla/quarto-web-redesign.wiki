@@ -59,10 +59,6 @@ I'm expecting these to be about an hour in length or so.
 
 Every guide should begin with an Introduction section that, at minimum, tells the reader what they will be learning, what minimum knowledge is required, and any links to data or example files right up front. Additionally, every guide should end with a "Next Steps" section that links the reader to other guides on the Quarto website, off-site resources that offer background knowledge on the subject covered, project ideas, or anything else that the author thinks is relevant. Besides these sections, the remaining structure of the How-To Guide is up to the author.
 
-## Explanations
-
-(Diataxis: [Explanation](https://diataxis.fr/explanation/))
-
 ## Reference
 
 (Diataxis: [Reference](https://diataxis.fr/reference/))
